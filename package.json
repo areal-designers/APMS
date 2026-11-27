@@ -1,0 +1,49 @@
+{
+  "name": "apms-desktop",
+  "productName": "AREAL PHARMACY MANAGEMENT SOFTWARE",
+  "version": "1.0.0",
+  "description": "Enterprise Pharmacy Management ERP by AREAL DESIGNERS",
+  "main": "main.js",
+  "author": "AREAL DESIGNERS <arealdesigners.2013@gmail.com>",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder --win portable"
+  },
+  "build": {
+    "appId": "com.arealdesigners.apms",
+    "productName": "AREAL PHARMACY MANAGEMENT SOFTWARE",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        "portable"
+      ]
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**/*",
+      "package.json"
+    ]
+  },
+  "keywords": [
+    "pharmacy",
+    "erp",
+    "marg",
+    "unisolve",
+    "gst",
+    "pos",
+    "desktop"
+  ],
+  "license": "Proprietary",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^45.4.1",
+    "electron-builder": "^26.18.0"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}
